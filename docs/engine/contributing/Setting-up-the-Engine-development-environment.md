@@ -1,8 +1,8 @@
-_If you've already built the engine and have the configuration set up but merely need a refresher on
-actually compiling the code, see [Compiling the engine](Compiling-the-engine.md)._
+If you've already built the engine and have the configuration set up but merely need a refresher on
+actually compiling the code, see [Compiling the engine](Compiling-the-engine.md).
 
-_If you are checking these instructions to refresh your memory and your fork of the engine is stale,
-make sure to merge up to HEAD before doing a `gclient sync`._
+If you are checking these instructions to refresh your memory and your fork of the engine is stale,
+make sure to merge up to HEAD before doing a `gclient sync`.
 
 # Getting dependencies
 
