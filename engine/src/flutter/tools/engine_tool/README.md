@@ -41,6 +41,22 @@ run at all outside of a valid repository setup.
 [architectural layers]: https://docs.flutter.dev/resources/architectural-overview#architectural-layers
 [setting up the engine development environment]: https://github.com/flutter/flutter/blob/main/docs/engine/contributing/Setting-up-the-Engine-development-environment.md
 
+<!--
+Documentation: engine_tool README
+
+Purpose:
+- Describes the purpose and usage of the `engine_tool` (invoked as `et`).
+- Provides installation and configuration guidance for contributors working with the Flutter engine tooling.
+
+Key note:
+- It is recommended to add the `et` executable to your PATH by appending the tool's `bin` directory to your shell configuration.
+
+Contents:
+- Installation steps
+- PATH setup instructions
+- Common commands and examples
+- Troubleshooting and contribution pointers
+-->
 It is recommended to add `et` to your `PATH` by adding the [`bin` folder][]:
 
 ```sh
